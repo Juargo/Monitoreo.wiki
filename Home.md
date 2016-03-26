@@ -1,2 +1,2 @@
 ### ### Perl command
-*  use Getopt::Long; para realizar opciones
+* [Getopt::Long](https://github.com/Juargo/Monitoreo/wiki/Getopt::Long)
